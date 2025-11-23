@@ -176,7 +176,7 @@ let () =
     let img = charger_pgm nom_entree in
     
 
-    let pixels_a_enlever = 1000 in
+    let pixels_a_enlever = 50 in (*nombre de pixels à supprimer par ligne*)
     let img_redim = redimensionner img pixels_a_enlever in
     
     sauvegarder_pgm nom_sortie img_redim;
